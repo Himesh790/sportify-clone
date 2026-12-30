@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+    <link rel="icon" href="./Assets/logo.png">
+    <title>Spotify - Web Player: Listen to Music, Podcasts, and Audiobooks Online</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="main">
+    
+    <div class="Sidebar">
+        <div class="nav">
+            <div class="nav-option">
+                <i class="fa-sharp fa-regular fa-house"></i>
+                <a href="#">Home</a>
+            </div>
+            <div class="nav-option">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <a href="#">Search</a>
+            </div>
+            <div class="library">
+                <div class="option">
+                  <div class="lib-option nav-option">
+                    <img src="./Assets/library_icon.png">
+                    <a href="#" > Your library</a>
+                    <i class=" fa-solid fa-plus"></i>
+                    <i class="fa-solid fa-arrow-right-long"></i>
+                  </div>
+                  <div class="box">
+                    <p class="boxp1">Create your first playlist</p>
+                    <p class="boxp2">It's easy, we'll help you</p>
+                    <button class="bags">Create playlist</button>
+                    
+                  </div>
+                  <div class="box">
+                    <p class="boxp1">Let's find some podcasts<br> to follow</p>
+                    <p class="boxp2">We'll keep you updated on new <br>episodes</p>
+                    <button class="bags">Browse podcasts</button>
+                  </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="main-content">
+        <div class="sticky-nav">
+            <div class="sticky-nav-icons">
+                <img src="./Assets/backward_icon.png">
+                <img src="./Assets/forward_icon.png" class="hide">
+            </div>
+                
+            <div class="sticky-nav-option">
+                <button class="bags hide">Explore Premium</button>
+                <button class="bags dark"> <i class="fa-regular fa-circle-down"></i>Install App</button>
+                <i class="fa-regular fa-circle-user"></i>
+            </div>
+                
+        </div>
+        <h2>Recently played</h2>
+        <div class="card">
+            
+            <div class="card-container">
+                
+                <img src="./Assets/card1img.jpeg">
+                <p class="card-title">Top 50-Global</p>
+                <p class="card-info">Your daily updates of the most played tracks</p>
+            </div>
+        </div><h2>Trending now near you</h2>
+        <div class="card-up">
+        <div class="card">
+            
+            <div class="card-container">
+                
+                <img src="./Assets/card2img.jpeg">
+                <p class="card-title">Indie India</p>
+                <p class="card-info">Your daily updates of the most played tracks</p>
+            </div>
+        </div>
+            <div class="card">
+            
+            <div class="card-container">
+                
+                <img src="./Assets/card3img.jpeg">
+                <p class="card-title">Indie India</p>
+                <p class="card-info">Your daily updates of the most played tracks</p>
+            </div>
+            </div>
+            <div class="card">
+            
+            <div class="card-container">
+                
+                <img src="./Assets/card4img.jpeg">
+                <p class="card-title">Top 50-Global</p>
+                <p class="card-info">Your daily updates of the most played tracks</p>
+            </div>
+            </div>
+        </div>
+        <h2>Featured Chart</h2>
+        <div class="card-up">
+            <div class="card">
+            
+            <div class="card-container">
+                
+                <img src="./Assets/card5img.jpeg">
+                <p class="card-title">Top Global</p>
+                <p class="card-info">Your daily updates of the most played tracks</p>
+            </div>
+            </div>
+            <div class="card">
+            
+            <div class="card-container">
+                
+                <img src="./Assets/card6img.jpeg">
+                <p class="card-title">Top Indian</p>
+                <p class="card-info">Your daily updates of the most played tracks</p>
+            </div>
+            </div>
+        </div>
+        <div class="footer">
+            <div class="lines"></div>
+        </div>
+    </div>
+    <div class="music-player">
+        <div class="album">
+            <img src="./Assets/card4img.jpeg">
+            <div class="name-music">
+                <a href="#" class="bold"> vasate</a>
+                <a href="#" class="normal"> by sfahgs</a>
+            </div>
+            <div class="play-icon">
+            <i class="fa-regular fa-heart"></i>
+            <i class="fa-solid fa-picture-in-picture"></i>
+            </div>
+
+        </div>
+        <div class="playback-menu">
+            <div class="play-icon-plus">
+                <img src="./Assets/player_icon1.png" class="music-icon">
+                <img src="./Assets/player_icon2.png" class="music-icon">
+                <img src="./Assets/player_icon3.png" class="music-icon" style="opacity: 1; height: 1.2rem;">
+                <img src="./Assets/player_icon4.png" class="music-icon">
+                <img src="./Assets/player_icon5.png" class="music-icon">
+            </div>
+            <div class="pogress-menu">
+                <span class="curr-time">0:00</span>
+                <input class="line-r" type="range" >
+                <span class="tota-time">3:33</span>
+            </div>
+        </div>
+        <div class="play-option">
+            <i class="fa-regular fa-square-caret-right"></i>
+            <i class="fa-solid fa-podcast"></i>
+            <i class="fa-solid fa-bars"></i>
+            <i class="fa-solid fa-computer"></i>
+            <i class="fa-solid fa-volume-high"></i>
+            <input type="range" class="line-rp">
+        </div>
+    </div>
+    </div>
+
+    
+</body>
+</html>
